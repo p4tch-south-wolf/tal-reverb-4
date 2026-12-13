@@ -69,3 +69,4 @@ It adds slow pitch movement to the reverb tail, which softens ringing and keeps 
 Tal Reverb 4 is a plugin by TAL Software. Windows is a trademark of Microsoft Corporation. All other product and company names are the property of their respective owners.
 
 <!-- m:fa5df517dd -->
+
